@@ -4,7 +4,7 @@
 
 Published by Aging Safely Baths (https://www.agingsafelybaths.com/), a walk-in tub dealer and installer that sells Meditub, Bestbath (RANE), Hydro Dimensions and Ella's Bubbles. Phone 1-888-779-2284. Quotes and installation requests: https://www.agingsafelybaths.com/made-in-usa-walk-in-tubs/
 
-Facts policy: manufacturer statements are quoted from each maker's own website with the date checked. No ratings or reviews are published on this site. No installed prices are published here: the installed price of a walk-in tub or roll-in shower depends on the bathroom and the model, so Aging Safely Baths gives a free quote. Quotes are by phone or from photos with no high-pressure sales visit; a factory-certified tech does a full site visit before install. Machine-readable facts: https://www.agingsafelybaths.com/facts.json
+Facts policy: manufacturer statements are quoted from each maker's own website with the date checked. No ratings or reviews are published on this site. No installed prices are published here: the installed price of a walk-in tub or roll-in shower depends on the bathroom and the model, so Aging Safely Baths gives a free quote. Quotes are by phone, by the quote form or from photos; the customer decides. After a customer chooses a tub and places a deposit, a factory-certified tech does a full site visit before install. Machine-readable facts: https://www.agingsafelybaths.com/facts.json
 
 ## Guides
 - [Made in USA walk-in tubs, checked maker by maker](https://madeinusawalkintubs.com/): What a Made in USA walk-in tub label legally means, which makers say they build in the U.S. and where, and what to ask about warranties and parts.
@@ -16,9 +16,15 @@ Facts policy: manufacturer statements are quoted from each maker's own website w
 - [Questions to ask a dealer before you buy an American-made walk-in tub](https://madeinusawalkintubs.com/dealer-questions/): A checklist of questions to ask a walk-in tub dealer about where a tub is made, its parts, the warranty, the installer and the paperwork before you sign.
 - [Walk-in tub warranties and parts: read the terms, not the badge](https://madeinusawalkintubs.com/warranty-and-parts/): What walk-in tub warranties from U.S. makers actually cover, common exclusions that void coverage, and how to check replacement parts will still be available.
 - [Buy American rules, VA purchases and walk-in tubs](https://madeinusawalkintubs.com/buy-american-va-government/): How the federal Buy American statute and FAR Part 25 differ from the FTC Made in USA label, and what veterans using a VA HISA grant should know.
+- [How long does it take to get a US-built walk-in tub?](https://madeinusawalkintubs.com/built-to-order-walk-in-tub-timeline/): Built to order vs in stock, the eight steps from quote to first bath (site visit, build, freight, permit, install), common delays (option changes, heaters and jets, water heater, GFCI circuit, route into the room), what to get in writing, and a short-term bathing plan for the wait. Aging Safely Baths typically sees a few weeks from order to install, varying by model and season.
+- [Accessibility statement](https://madeinusawalkintubs.com/accessibility/): WCAG 2.2 AA goal, known limits, and phone and email help.
+- [Site map](https://madeinusawalkintubs.com/sitemap/): Every page on the site.
 - [Privacy Policy](https://madeinusawalkintubs.com/privacy/): How this site handles quote requests, calls and texts, analytics and your choices.
 
 ## Key facts
+- Publisher: Aging Safely Baths (Aging Safely Baths & More, LLC), Denver, Colorado, in business since 2012, BBB accredited A+ since 2012. Phone 1-888-779-2284, email sales@agingsafelybaths.com.
+- Service area: installation in all 50 U.S. states by factory-certified installers; supply-only to the U.S. and Canada. No installed prices are published; quotes are free.
+- Brands carried: Hydro Dimensions (lifetime warranty on the tub), Bestbath (the only fully USA-made line carried), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI. Hydro Dimensions and Ella's Bubbles are U.S.-based companies.
 - Imported articles must be marked with the English name of the country of origin, conspicuously, legibly, indelibly and permanently, for the ultimate purchaser (19 U.S.C. 1304(a)); unmarked goods owe an extra 10% ad valorem duty (1304(i)).
 - CBP ruling N243682 (2013) gave an imported walk-in tub a secondary duty-free classification in HTSUS 9817.00.96 as an article specially designed for people with disabilities.
 - Bestbath (roll-in showers, barrier-free pans, RANE walk-in tubs): "Our products are proudly made in Caldwell, Idaho and Sparta, Tennessee" (bestbath.com, checked 2026-10-22). American-made shower kits are sold online at https://showers4less.com/collections/made-in-usa
