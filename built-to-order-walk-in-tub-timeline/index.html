@@ -163,7 +163,6 @@ busy=true;b.disabled=true;b.textContent='Sending…';var d=new FormData(f);['_te
 fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:d,credentials:'omit'}).then(function(r){return r.json()}).then(function(j){
 if(j&&(j.ok===true||String(j.success)==='true')){f.querySelector('.fgrid').hidden=true;f.querySelector('#f-msg').parentNode.hidden=true;b.parentNode.hidden=true;say('Thank you. Your request was sent to Aging Safely Baths, and someone will call you back.',true)}else throw 0}).catch(function(){busy=false;b.disabled=false;b.textContent='Request a callback';say('Sorry, your request did not go through. Please call 1-888-779-2284 and we will help you directly.',false)})});})();</script>
 <script src="/lead-send.js" defer></script>
-<script src="/assets/cyber.js?v=1" defer></script>
 <script src="/assets/a11y.js?v=1" defer></script>
 <script src="/assets/bot.js?v=1" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=1"></script>
 </body>
