@@ -689,7 +689,7 @@
         "does insurance cover it",
         "long term care insurance"
       ],
-      "answer": "Coverage varies a lot by plan. Some long-term care or Medicare Advantage plans may help, so call your plan and ask about home safety or accessibility benefits.",
+      "answer": "Coverage varies a lot by plan. Some long-term care or Medicare Advantage plans may help, so call your plan and ask about home or accessibility benefits.",
       "followups": [
         "Does Medicare help?",
         "Ways to pay for it"
@@ -702,6 +702,7 @@
         "is it safe",
         "will it stop falls",
         "will it lower the risk of a slip",
+        "will it lower fall risk",
         "is a walkin tub safe",
         "can i still fall"
       ],
@@ -724,7 +725,7 @@
       ],
       "answer": "Falls are a big concern for many older adults. The CDC has free, trusted fall prevention tools at <a href=\"https://www.cdc.gov/steadi/\">CDC STEADI</a> and <a href=\"https://www.cdc.gov/falls/\">CDC Older Adult Falls</a>. A talk with your doctor is a great first step.",
       "followups": [
-        "Is it safe?",
+        "Will it lower fall risk?",
         "Walk-in tub or shower?"
       ]
     },
